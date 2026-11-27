@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#da291c"/><stop offset="1" stop-color="#7d1005"/></linearGradient></defs>
+  <path d="M60 6 106 20v38c0 30-20 48-46 58C34 106 14 88 14 58V20Z" fill="url(#g)" stroke="#fbe122" stroke-width="4"/>
+  <text x="60" y="64" font-family="Tahoma,Arial" font-size="22" font-weight="bold" fill="#fff" text-anchor="middle">MUFC</text>
+  <text x="60" y="94" font-family="Tahoma,Arial" font-size="11" fill="#fbe122" text-anchor="middle">UNITED</text>
+</svg>
