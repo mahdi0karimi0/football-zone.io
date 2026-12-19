@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ef0107"/><stop offset="1" stop-color="#9c0009"/></linearGradient></defs>
+  <path d="M60 6 106 20v38c0 30-20 48-46 58C34 106 14 88 14 58V20Z" fill="url(#g)" stroke="#9c824a" stroke-width="4"/>
+  <text x="60" y="36" font-family="Tahoma,Arial" font-size="13" font-weight="bold" fill="#fff" text-anchor="middle" letter-spacing="1">ARSENAL</text>
+  <g fill="#fff">
+    <rect x="24" y="50" width="9" height="15" rx="2"/>
+    <path d="M31 53h55l9 4.5-9 4.5H31z"/>
+    <path d="M43 62h24l-5 12H48z"/>
+    <circle cx="54" cy="80" r="9"/>
+  </g>
+  <circle cx="54" cy="80" r="4" fill="#9c0009"/>
+  <text x="60" y="103" font-family="Tahoma,Arial" font-size="10" font-weight="bold" fill="#f3d17a" text-anchor="middle">1886</text>
+</svg>

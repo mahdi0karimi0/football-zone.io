@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 120 120">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a53a8"/><stop offset="1" stop-color="#034694"/></linearGradient>
+    <path id="arcTop" d="M14 60a46 46 0 0 1 92 0"/>
+    <path id="arcBot" d="M14 60a46 46 0 0 0 92 0"/>
+  </defs>
+  <circle cx="60" cy="60" r="58" fill="#fff"/>
+  <circle cx="60" cy="60" r="58" fill="none" stroke="#034694" stroke-width="2"/>
+  <circle cx="60" cy="60" r="41" fill="url(#g)"/>
+  <text font-family="Tahoma,Arial" font-size="10.5" font-weight="bold" fill="#034694" letter-spacing="2"><textPath xlink:href="#arcTop" href="#arcTop" startOffset="50%" text-anchor="middle">CHELSEA</textPath></text>
+  <text font-family="Tahoma,Arial" font-size="8" font-weight="bold" fill="#034694" letter-spacing="1.5"><textPath xlink:href="#arcBot" href="#arcBot" startOffset="50%" text-anchor="middle">FOOTBALL CLUB</textPath></text>
+  <g fill="#d1a33c">
+    <circle cx="60" cy="30" r="4"/>
+    <rect x="54" y="35" width="12" height="3" rx="1.5"/>
+    <rect x="58.5" y="38" width="3" height="18" rx="1.5"/>
+  </g>
+  <text x="60" y="82" font-family="Tahoma,Arial" font-size="24" font-weight="bold" fill="#fff" text-anchor="middle">CFC</text>
+  <circle cx="33" cy="60" r="4.5" fill="#d1332e"/><circle cx="87" cy="60" r="4.5" fill="#d1332e"/>
+  <circle cx="33" cy="60" r="1.5" fill="#f3d17a"/><circle cx="87" cy="60" r="1.5" fill="#f3d17a"/>
+  <circle cx="13" cy="60" r="6" fill="#fff" stroke="#034694" stroke-width="1.5"/>
+  <circle cx="107" cy="60" r="6" fill="#fff" stroke="#034694" stroke-width="1.5"/>
+  <path d="M13 56.5l3.3 2.4-1.3 3.9h-4l-1.3-3.9z" fill="#034694"/>
+  <path d="M107 56.5l3.3 2.4-1.3 3.9h-4l-1.3-3.9z" fill="#034694"/>
+</svg>
